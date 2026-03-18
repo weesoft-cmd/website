@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C.R.A.I.G is Coming Soon!</title>
+    <style>
+        /* Style global très épuré */
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: #ffffff;
+            font-family: 'Courier New', Courier, monospace; /* Police style code/rétro */
+            color: #2c3e50;
+            text-align: center;
+            position: relative; /* Pour positionner le footer en bas */
+        }
+
+        .container {
+            max-width: 600px;
+            padding: 20px;
+        }
+
+        /* L'animation de C.R.A.I.G qui court/sautille */
+        .craig-running {
+            width: 250px;
+            height: auto;
+            /* On lance l'animation "run" en boucle */
+            animation: run 0.4s infinite alternate ease-in-out;
+        }
+
+        /* L'ombre sous C.R.A.I.G qui réagit à ses sauts */
+        .shadow {
+            width: 120px;
+            height: 15px;
+            background: rgba(0, 0, 0, 0.1);
+            border-radius: 50%;
+            margin: -5px auto 30px auto;
+            animation: shadow-pulse 0.4s infinite alternate ease-in-out;
+        }
+
+        /* Les images clés de l'animation */
+        @keyframes run {
+            0% { transform: translateY(0) rotate(0deg); }
+            100% { transform: translateY(-25px) rotate(5deg); } /* Il saute et se penche en avant */
+        }
+
+        @keyframes shadow-pulse {
+            0% { transform: scale(1); opacity: 0.8; }
+            100% { transform: scale(0.6); opacity: 0.2; }
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        p {
+            font-size: 1.2em;
+            color: #7f8c8d;
+            line-height: 1.5;
+        }
+
+        .dots {
+            animation: blink 1.5s infinite;
+        }
+
+        @keyframes blink {
+            0%, 20% { content: "."; }
+            40% { content: ".."; }
+            60%, 100% { content: "..."; }
+        }
+
+        /* Le style du Copyright */
+        .footer {
+            position: absolute;
+            bottom: 20px;
+            font-size: 0.85em;
+            color: #95a5a6;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="craig-logo.png" alt="CRAIG Robot" class="craig-running">
+        <div class="shadow"></div>
+
+        <h1>C.R.A.I.G is on his way!</h1>
+        <p>Our intelligent document analysis system is currently under construction<span class="dots">...</span></p>
+        
+        <p style="margin-top: 40px; font-size: 0.9em; color: #bdc3c7;">
+            Processing data... Please stand by.
+        </p>
+    </div>
+
+    <div class="footer">
+        &copy; 2026 WeeSoft. All rights reserved.
+    </div>
+
+</body>
+</html>
