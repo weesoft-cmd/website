@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'CameraPlainVariable';
+  src: url('https://cdn.gpteng.co/mcp-widgets/v1/fonts/CameraPlainVariable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  background: #f8fafc;
+  background-image: 
+    radial-gradient(circle at 20% 30%, #e2e8f0 1px, transparent 1px),
+    radial-gradient(circle at 80% 70%, #e2e8f0 1px, transparent 1px),
+    radial-gradient(circle at 40% 80%, #e2e8f0 1px, transparent 1px),
+    radial-gradient(circle at 70% 20%, #e2e8f0 1px, transparent 1px);
+  background-size: 80px 80px;
+  font-family:    -apple-system, BlinkMacSystemFont, 'CameraPlainVariable', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif, system-ui, sans-serif;
+  /* font-family: 'CameraPlainVariable', system-ui, sans-serif; */
+}
