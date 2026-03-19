@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weesoft</title>
+    <meta name="description" content="Weesoft - Solutions d'IA et analyse de documents. Découvrez C.R.A.I.G, notre moteur de reconnaissance intelligente.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        @font-face {
+            font-family: 'OCR A Extended';
+            src: url('../src/assets/fonts/OCRAEXT.woff2') format('woff2'),
+                 url('../src/assets/fonts/OCRAEXT.TTF') format('truetype');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        #nav-menu { font-family: 'OCR A Extended', monospace; font-weight: bold; font-size: 24px; }
+        .gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #2563eb);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold tracking-tight "><img src="../src/assets/logo-weesoft-title.png" alt="logo Weesoft" height="40" width="120"></span>
+                </div>
+                <div class="hidden md:flex items-center">
+                    <div id="nav-menu">
+                        <div class="ml-10 flex items-baseline space-x-8">
+                            <a href="#propos" class="hover:text-blue-600 px-3 py-2 font-medium transition">à propos</a>
+                            <a href="#contact" class="hover:text-blue-600 px-3 py-2 font-medium transition">contact</a>
+                        </div>
+                    </div>
+                    <div class="ml-8 text-sm font-semibold text-slate-600 flex items-center space-x-2 border-l border-slate-300 pl-6">
+                        <span class="text-blue-600 cursor-default">FR</span>
+                        <span>/</span>
+                        <a href="../en/" class="hover:text-blue-600 transition">EN</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-32 pb-16 md:pt-48 md:pb-32 px-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight">
+                Comment profiter des capacités de l'intelligence artificielle <span class="gradient-text">sans exposer ses données textuelles ?</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-600 mb-10 max-w-2xl mx-auto">
+                Notre réponse s'appelle C.R.A.I.G. Analysez, extrayez et automatisez vos documents avec une confidentialité inégalée.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#craig" class="bg-blue-600 text-white px-8 py-4 rounded-xl font-bold shadow-lg shadow-blue-200 hover:bg-blue-700 transition">Découvrir C.R.A.I.G</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="propos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-blue-600 font-bold tracking-widest uppercase text-sm">Notre Produit Phare</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-6">C.R.A.I.G : L'IA "Haute Couture"</h2>
+                    <p class="text-slate-600 text-lg mb-6">
+                        C.R.A.I.G n'est pas qu'un simple OCR. C'est un moteur d'intelligence documentaire capable de comprendre la structure de vos factures, contrats et formulaires spécifiques.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center text-slate-700">
+                            <svg class="h-6 w-6 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            Extraction de données structurées (JSON, CSV)
+                        </li>
+                        <li class="flex items-center text-slate-700">
+                            <svg class="h-6 w-6 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            Apprentissage sur mesure pour vos métiers
+                        </li>
+                        <li class="flex items-center text-slate-700">
+                            <svg class="h-6 w-6 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            Intégration API fluide
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-slate-100 rounded-3xl p-8 shadow-inner border border-slate-200">
+                    <div class="aspect-video bg-blue-600/10 rounded-xl border-2 border-dashed border-blue-200 flex items-center justify-center">
+                        <img src="../src/assets/craig-preview.png"  alt="preview C.R.A.I.G">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="avantages" class="py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-16">Pourquoi choisir C.R.A.I.G ?</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl border border-slate-200 hover:shadow-xl transition duration-300">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.040L3 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622l-1.618-3.016z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Sécurité</h3>
+                    <p class="text-slate-600">Vous avez la possibilité de déployer la solution en interne au sein de votre infrastructure ou bien en mode SAAS. Nous garantissons ainsi une confidentialité totale et une conformité RGPD stricte.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl border border-slate-200 hover:shadow-xl transition duration-300">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Vitesse</h3>
+                    <p class="text-slate-600">Traitez des milliers de pages en quelques secondes. Libérez vos équipes des tâches répétitives.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl border border-slate-200 hover:shadow-xl transition duration-300">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Précision</h3>
+                    <p class="text-slate-600">Nos modèles sont entraînés pour réduire le taux d'erreur de lecture de 95% par rapport à un OCR standard.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-20 bg-slate-900 text-slate-400">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12 border-b border-slate-800 pb-12">
+            <div>
+                <span class="text-white text-2xl font-bold block mb-6">WEESOFT</span>
+                <p class="mb-6">Vous avez un projet d'automatisation ? Parlons-en.</p>
+                <a href="mailto:contact@weesoft.fr" class="text-blue-400 font-bold text-xl hover:text-blue-300 transition">contact@weesoft.fr</a>
+            </div>
+            <div class="text-right">
+                <p class="font-medium text-white mb-4">Navigation</p>
+                <ul class="space-y-2">
+                     <li><a href="#propos" class="hover:text-white transition">À propos</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 pt-8 flex flex-col md:flex-row justify-between items-center text-sm">
+            <p>&copy; 2026 Weesoft. Tous droits réservés.</p>
+        </div>
+    </footer>
+</body>
+</html>
